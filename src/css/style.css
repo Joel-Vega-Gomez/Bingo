@@ -2,3 +2,10 @@
     display: grid;
     grid-template-columns: repeat(9, 70px);
 }
+
+.cela {
+    padding: 20px;
+    height: 26px;
+    text-align: center;
+    border: 1px solid #ccc;
+}
