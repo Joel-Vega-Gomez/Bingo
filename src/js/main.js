@@ -190,3 +190,20 @@ while (hay3iguales != false || hay4Seguidas2veces != false) {
 }
 
 
+// Generació del cartro al HTML.
+let container = document.getElementById("cartro");
+
+for (let i = 0; i < cartroFiles.length; i++) {
+    for (let j = 0; j < cartroFiles2[i].length; j++) {
+        let cela = document.createElement("div");
+        cela.classList.add("cela");
+        if (cartroFiles2[i][j] == "N") {
+            cela.style.backgroundColor = "black";
+        } else {
+            cela.textContent = cartroFiles2[i][j];
+        }
+        container.appendChild(cela);
+    }
+}
+
+
