@@ -1,0 +1,4 @@
+#cartro {
+    display: grid;
+    grid-template-columns: repeat(9, 70px);
+}
